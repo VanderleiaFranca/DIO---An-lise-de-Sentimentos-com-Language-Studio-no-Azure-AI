@@ -38,7 +38,7 @@ Para explorar os recursos do Estúdio de Fala, acesse: https://speech.microsoft.
 #### 🎙️ - Speech to Text
 Escolha a opção "Conversão de fala em texto", depois grave ou envie um áudio.
 <img width="1920" height="874" alt="Captura de Tela (175)" src="https://github.com/user-attachments/assets/a07b4f45-15fc-4c3c-a0af-47e7d94a6997" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7546de26-6fe1-49be-9cc9-ef4166068b51" />
+<img width="1920" height="873" alt="Captura de Tela (176)" src="https://github.com/user-attachments/assets/e67ba09c-0c08-4dbc-84ee-6a15aaa262f2" />
 
 💬 Observações -> Sem utilizar as opções avançadas, o sistema transceveu o áudio em um único bloco com boa precisão e no idioma correto, mas houve um erro de pontuação.
 Quando usado a diarização, o sistema identificou a quantidade de locutores corretamente, mas teve dificuldade de determinar onde começava e terminava a fala de cada um.
@@ -48,9 +48,10 @@ Um erro comum nos dois casos foi a inabilidade do sitema em identificar quando u
 Escolha a opção "Conversão de texto em fala".
 Escolha os detalhes da voz que você vai usar e depois escreva um texto.
 <img width="1920" height="847" alt="Captura de Tela (179)" src="https://github.com/user-attachments/assets/13f66557-10eb-4d84-b3c7-f827ba03df9d" />
+<img width="1920" height="868" alt="Captura de Tela (180)" src="https://github.com/user-attachments/assets/c17433da-05d9-48f7-99b2-41c3a502a391" />
+<img width="1920" height="868" alt="Captura de Tela (181)" src="https://github.com/user-attachments/assets/b7d059c4-ef9b-4c20-92ec-49e8a895c57f" />
 
-
-💬 Observações ->
+💬 Observações -> O sistema fez uma ótima conversão do texto para fala. Os diferentes tipos de filtros que você pode escolher para caracterizer a voz ajuda a dar um tom menos robótico e mais contextualizado com o que se quer. No entanto, ainda há espaço para melhora nesse sentido, pois falta muito da sutileza humana.
 
 #### 🌍 - Speech Translation
 Escolha a opção "Conversão de fala em texto", e depois "Tradução de fala". 
