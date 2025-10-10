@@ -70,12 +70,7 @@ Com o recurso de "Serviço de Linguagem" criado, é preciso conectá-lo ao Langu
 <img width="1625" height="870" alt="Captura de Tela (183)" src="https://github.com/user-attachments/assets/71362b06-ab41-4ac4-beee-8726df31fb5a" />
 
 - Preencha as informações e selecione o recurso recém-criado.
-
-  
-  
-  
-  
-  Funcionalidades observadas:
+- Funcionalidades observadas:
     - Extração de frases-chave
     - Análise de sentimento
     - Reconhecimento de entidades nomeadas (NER)
