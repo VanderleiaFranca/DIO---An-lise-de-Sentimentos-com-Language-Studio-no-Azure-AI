@@ -63,9 +63,18 @@ Grave ou envie um áudio e veja o resultado traduzido em tempo real.
 💬 Conclusão: Olhando o resultado dos textes nos três recursos o que pude concluir é que quando existem vários locutores, o sitema tem dificuldade de identificar o que cada um fala, o que pode gerar erros na hora de colocar a pontuação. O que pode levar a erros na hora de interpretar, seja o texto transcrito quanto a tradução fornecida. No geral o serviço de fala consegue dar uma base para entender o que está sendo dito.
 
 
-### 🧩 4. Azure Language Studio
-  Acesso: https://language.cognitive.azure.com
-  Modo de exploração utilizado: Demo Mode (sem recurso vinculado)
+### 🧩 4. Explorando o Azure Language Studio
+Com o recurso de "Serviço de Linguagem" criado, é preciso conectá-lo ao Language Studio. Para isso, siga os seguintes passos: 
+- Acesse https://language.cognitive.azure.com.
+- Na página inicial, acesse os recursos criados através do botão "Selecionar um recurso".
+<img width="1625" height="870" alt="Captura de Tela (183)" src="https://github.com/user-attachments/assets/71362b06-ab41-4ac4-beee-8726df31fb5a" />
+
+- Preencha as informações e selecione o recurso recém-criado.
+
+  
+  
+  
+  
   Funcionalidades observadas:
     - Extração de frases-chave
     - Análise de sentimento
